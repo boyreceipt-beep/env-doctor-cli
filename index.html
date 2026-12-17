@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Env Doctor CLI — $12</title>
+<meta name="description" content="Audit .env against your code and .env.example, scan for hardcoded secrets (redacted), generate a safe .env.example. One Python file, zero dependencies, CI-ready.">
+<link rel="canonical" href="https://boyreceipt-beep.github.io/env-doctor-cli/">
+<meta property="og:title" content="Env Doctor CLI">
+<meta property="og:description" content="Your .env, your code, and your .env.example disagree. Find where — before production does.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Env Doctor CLI","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"12","priceCurrency":"USD"}}</script>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#f6f7f9;color:#1a1d21}
+main{max-width:720px;margin:48px auto;padding:0 20px}
+.card{background:#fff;border:1px solid #e2e5ea;border-radius:16px;padding:32px}
+.price{font-size:40px;font-weight:800}
+.btn{display:inline-block;background:#0070ba;color:#fff;text-decoration:none;
+padding:14px 28px;border-radius:10px;font-weight:700;font-size:18px}
+li{margin:8px 0} small{color:#667085} code{background:#eef2ff;padding:2px 6px;border-radius:6px}
+pre{background:#101828;color:#e6edf3;padding:16px;border-radius:10px;overflow-x:auto;font-size:13px}
+</style></head><body><main><div class="card">
+<h1>Env Doctor CLI</h1>
+<p>Your <strong>.env</strong>, your <strong>code</strong>, and your
+<strong>.env.example</strong> disagree. Env Doctor finds where —
+<strong>before production does</strong>. No API keys, no subscriptions,
+no pip installs. Reports never print a full secret.</p>
+<ul>
+<li><strong>check</strong>: variables read by code but missing from .env,
+undocumented in .env.example, empty/placeholder values (<code>changeme</code>),
+duplicates, malformed lines, real secrets pasted into .env.example,
+.env missing from .gitignore, loose file permissions</li>
+<li><strong>scan</strong>: hardcoded AWS / GitHub / OpenAI / Stripe / Slack /
+Google keys, JWTs, private keys, <code>password = "…"</code> literals — redacted</li>
+<li><strong>example</strong>: generate a safe .env.example from .env + code
+usage, secrets blanked automatically</li>
+<li>Reads Python, JS/TS, Go, Ruby, PHP, Java, Rust, and shell env usage</li>
+<li>CI-ready: <code>--json</code>, <code>--strict</code>, exit codes 0/1/2</li>
+<li>One Python file, standard library only, Python 3.8+</li>
+</ul>
+<pre>python3 env_doctor.py check . --strict
+python3 env_doctor.py scan .
+python3 env_doctor.py example . --write</pre>
+<p class="price">$12 <small>one-time</small></p>
+<p><a class="btn" href="https://www.paypal.me/FadhlurRahman185/12">Buy with PayPal — $12</a></p>
+<p><small>After paying, download from
+<a href="https://github.com/boyreceipt-beep/env-doctor-cli">github.com/boyreceipt-beep/env-doctor-cli</a>.
+MIT licensed. By Fadhlur Rahman.</small></p>
+</div></main></body></html>
